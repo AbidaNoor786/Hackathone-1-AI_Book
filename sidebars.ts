@@ -2,6 +2,7 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
 
 const sidebars: SidebarsConfig = {
   bookSidebar: [
+    'index', // Add this line to include the main index page
     {
       type: 'category',
       label: 'Module 1: Robotic Nervous System (ROS 2)',
